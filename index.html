@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta massaAtomicame="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+     <script src="darkmode.js" defer></script>
+    <title>Tabela Periódica</title>
+  </head>
+  <body>
+     <button id="toggle-dark-mode">Alternar para Modo Escuro</button>
+    <h1>Tabela Periódica dos Elementos</h1>
+    <h2>Grupo</h2>
+    <h2 class="textP">Periodo</h2>
+    <table>
+      <tr>
+        <td class="nãometais">
+          <span class="numero">1</span> <br>
+          <span class="elemento">H</span> <br>
+          <span class="nome">Hidrogênio</span> <br>
+          <span class="massaAtomica">1,008</span> <br>
+        </td>
+        <td colspan="16" class="colspan"></td>
+        <td class="gasesnobres">
+          <span class="numero">2</span><br>
+          <span class="elemento">He </span><br>
+          <span class="nome">hélio </span><br>
+          <span class="massaAtomica">4,0026</span>
+        </td>
+           </tr>
+        <tr>
+            <td class="metaisalcalino">
+                <span class="numero">3</span><br>
+                <span class="elemento">Li</span><br> 
+                <span class="nome">lítio</span><br> 
+                <span class="massaAtomica">6,94</span>
+            </td>
+            <td class="metaisaterroso">
+                <span class="numero">4</span><br>
+                <span class="elemento">Be</span><br> 
+                <span class="nome">berílio</span><br> 
+                <span class="massaAtomica">9,0122</span>
+            </td>
+         
+            <td colspan="10" class="colspan"></td>
+            <td class="semimetais">
+                <span class="numero">5</span><br>
+                <span class="elemento">B</span><br> 
+                <span class="nome">boro</span><br> 
+                <span class="massaAtomica">10,81</span>
+            </td>
+            <td class="nãometais">
+                <span class="numero">6</span><br>
+                <span class="elemento">C</span><br> 
+                <span class="nome">carbono</span><br> 
+                <span class="massaAtomica">12,011</span>
+            </td>
+            <td class="nãometais">
+                <span class="numero">7</span><br>
+                <span class="elemento">N</span><br> 
+                <span class="nome">nitrogênio</span><br> 
+                <span class="massaAtomica">14,007</span>
+            </td>
+            <td class="nãometais">
+                <span class="numero">8</span><br>
+                <span class="elemento">O</span><br> 
+                <span class="nome">oxigênio</span><br> 
+                <span class="massaAtomica">15,999</span>
+            </td>
+            <td class="halogenios">
+                <span class="numero">9</span><br>
+                <span class="elemento">F</span><br> 
+                <span class="nome">flúor</span><br> 
+                <span class="massaAtomica">18,998</span>
+            </td>
+            <td class="gasesnobres">
+                <span class="numero">10</span><br>
+                <span class="elemento">Ne</span><br> 
+                <span class="nome">neônio</span><br> 
+                <span class="massaAtomica">20,180</span>
+            </td>
+        </tr>
+        <tr>
+            <td  class="metaisalcalino">
+                <span class="numero">11</span><br>
+                <span class="elemento">Na</span><br> 
+                <span class="nome">sódio</span><br> 
+                <span class="massaAtomica">22,990</span>
+            </td>
+            <td class="metaisaterroso">
+                <span class="numero">12</span><br>
+                <span class="elemento">Mg</span><br> 
+                <span class="nome">magnésio</span><br> 
+                <span class="massaAtomica">24,305</span>
+            </td>
+            <td colspan="10" class="colspan"></td>
+            <td class="outros">
+                <span class="numero">13</span><br>
+                <span class="elemento">Al</span><br> 
+                <span class="nome">alumínio</span><br> 
+                <span class="massaAtomica">26,982</span>
+            </td>
+            <td class="semimetais">
+                <span class="numero">14</span><br>
+                <span class="elemento">Si</span><br> 
+                <span class="nome">silício</span><br> 
+                <span class="massaAtomica">28,085</span>
+            </td>
+            <td class="nãometais">
+                <span class="numero">15</span><br>
+                <span class="elemento">P</span><br> 
+                <span class="nome">fósforo</span><br> 
+                <span class="massaAtomica">30,974</span>
+            </td>
+            <td class="nãometais">
+                <span class="numero">16</span><br>
+                <span class="elemento">S</span><br> 
+                <span class="nome">enxofre</span><br> 
+                <span class="massaAtomica">32,06</span>
+            </td>
+            <td class="halogenios">
+                <span class="numero">17</span><br>
+                <span class="elemento">Cl</span><br> 
+                <span class="nome">cloro</span><br> 
+                <span class="massaAtomica">35,45</span>
+            </td>
+            <td class="gasesnobres">
+                <span class="numero">18</span><br>
+                <span class="elemento">Ar</span><br> 
+                <span class="nome">argônio</span><br> 
+                <span class="massaAtomica">39,948</span>
+            </td>
+        </tr>
+        <tr>
+            <td class="metaisalcalino">
+                <span class="numero">19</span><br>
+                <span class="elemento">K</span><br> 
+                <span class="nome">potássio</span><br> 
+                <span class="massaAtomica">39,098</span>
+            </td>
+            <td class="metaisaterroso">
+                <span class="numero">20</span><br>
+                <span class="elemento">Ca</span><br> 
+                <span class="nome">cálcio</span><br> 
+                <span class="massaAtomica">40,078</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">21</span><br>
+                <span class="elemento">Sc</span><br> 
+                <span class="nome">escândio</span><br> 
+                <span class="massaAtomica">44,956</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">22</span><br>
+                <span class="elemento">Ti</span><br> 
+                <span class="nome">titânio</span><br> 
+                <span class="massaAtomica">47,867</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">23</span><br>
+                <span class="elemento">V</span><br> 
+                <span class="nome">vanádio</span><br> 
+                <span class="massaAtomica">50,942</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">24</span><br>
+                <span class="elemento">Cr</span><br> 
+                <span class="nome">crômio</span><br> 
+                <span class="massaAtomica">51,996</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">25</span><br>
+                <span class="elemento">Mn</span><br> 
+                <span class="nome">manganês</span><br> 
+                <span class="massaAtomica">54,938</span>
+            </td>
+            <td class="metaistransicao" >
+                <span class="numero">26</span><br>
+                <span class="elemento">Fe</span><br> 
+                <span class="nome">ferro</span><br> 
+                <span class="massaAtomica">55,845</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">27</span><br>
+                <span class="elemento">Co</span><br> 
+                <span class="nome">cobalto</span><br> 
+                <span class="massaAtomica">58,933</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">28</span><br>
+                <span class="elemento">Ni</span><br> 
+                <span class="nome">níquel</span><br> 
+                <span class="massaAtomica">58,693</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">29</span><br>
+                <span class="elemento">Cu</span><br> 
+                <span class="nome">cobre</span><br> 
+                <span class="massaAtomica">63,546</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">30</span><br>
+                <span class="elemento">Zn</span><br> 
+                <span class="nome">zinco</span><br> 
+                <span class="massaAtomica">65,38</span>
+            </td>
+            <td class="outros">
+                <span class="numero">31</span><br>
+                <span class="elemento">Ga</span><br> 
+                <span class="nome">gálio</span><br> 
+                <span class="massaAtomica">69,723</span>
+            </td>
+            <td class="semimetais">
+                <span class="numero">32</span><br>
+                <span class="elemento">Ge</span><br> 
+                <span class="nome">germânio</span><br> 
+                <span class="massaAtomica">72,630</span>
+            </td>
+            <td class="semimetais">
+                <span class="numero">33</span><br>
+                <span class="elemento">As</span><br> 
+                <span class="nome">arsênio</span><br> 
+                <span class="massaAtomica">74,922</span>
+            </td>
+            <td class="nãometais">
+                <span class="numero">34</span><br>
+                <span class="elemento">Se</span><br> 
+                <span class="nome">selênio</span><br> 
+                <span class="massaAtomica">78,971</span>
+            </td>
+            <td class="halogenios">
+                <span class="numero">35</span><br>
+                <span class="elemento">Br</span><br> 
+                <span class="nome">bromo</span><br> 
+                <span class="massaAtomica">79,904</span>
+            </td>
+            <td class="gasesnobres">
+                <span class="numero">36</span><br>
+                <span class="elemento">Kr</span><br> 
+                <span class="nome">criptônio</span><br> 
+                <span class="massaAtomica">83,798</span>
+            </td>
+        </tr>
+        <tr>
+            <td class="metaisalcalino">
+                <span class="numero">37</span><br>
+                <span class="elemento">Rb</span><br> 
+                <span class="nome">rubídio</span><br> 
+                <span class="massaAtomica">85,468</span>
+            </td>
+            <td class="metaisaterroso">
+                <span class="numero">38</span><br>
+                <span class="elemento">Sr</span><br> 
+                <span class="nome">estrôncio</span><br> 
+                <span class="massaAtomica">87,62</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">39</span><br>
+                <span class="elemento">Y</span><br> 
+                <span class="nome">ítrio</span><br> 
+                <span class="massaAtomica">88,906</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">40</span><br>
+                <span class="elemento">Zr</span><br> 
+                <span class="nome">zircônio</span><br> 
+                <span class="massaAtomica">91,224</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">41</span><br>
+                <span class="elemento">Nb</span><br> 
+                <span class="nome">nióbio</span><br> 
+                <span class="massaAtomica">92,906</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">42</span><br>
+                <span class="elemento">Mo</span><br> 
+                <span class="nome">molibdênio</span><br> 
+                <span class="massaAtomica">95,95</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">43</span><br>
+                <span class="elemento">Tc</span><br> 
+                <span class="nome">tecnécio</span><br> 
+                <span class="massaAtomica">[98]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">44</span><br>
+                <span class="elemento">Ru</span><br> 
+                <span class="nome">rutênio</span><br> 
+                <span class="massaAtomica">101,07</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">45</span><br>
+                <span class="elemento">Rh</span><br> 
+                <span class="nome">ródio</span><br> 
+                <span class="massaAtomica">102,91</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">46</span><br>
+                <span class="elemento">Pd</span><br> 
+                <span class="nome">paládio</span><br> 
+                <span class="massaAtomica">106,42</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">47</span><br>
+                <span class="elemento">Ag</span><br> 
+                <span class="nome">prata</span><br> 
+                <span class="massaAtomica">107,87</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">48</span><br>
+                <span class="elemento">Cd</span><br> 
+                <span class="nome">cádmio</span><br> 
+                <span class="massaAtomica">112,41</span>
+            </td>
+            <td class="outros">
+                <span class="numero">49</span><br>
+                <span class="elemento">In</span><br> 
+                <span class="nome">índio</span><br> 
+                <span class="massaAtomica">114,82</span>
+            </td>
+            <td class="outros">
+                <span class="numero">50</span><br>
+                <span class="elemento">Sn</span><br> 
+                <span class="nome">estanho</span><br> 
+                <span class="massaAtomica">118,71</span>
+            </td>
+            <td class="semimetais">
+                <span class="numero">51</span><br>
+                <span class="elemento">Sb</span><br> 
+                <span class="nome">antimônio</span><br> 
+                <span class="massaAtomica">121,76</span>
+            </td>
+            <td class="semimetais">
+                <span class="numero">52</span><br>
+                <span class="elemento">Te</span><br> 
+                <span class="nome">telúrio</span><br> 
+                <span class="massaAtomica">127,60</span>
+            </td>
+            <td class="halogenios">
+                <span class="numero">53</span><br>
+                <span class="elemento">I</span><br> 
+                <span class="nome">iodo</span><br> 
+                <span class="massaAtomica">126,90</span>
+            </td>
+            <td class="gasesnobres">
+                <span class="numero">54</span><br>
+                <span class="elemento">Xe</span><br> 
+                <span class="nome">xenônio</span><br> 
+                <span class="massaAtomica">131,29</span>
+            </td>
+        </tr>
+        <tr>
+            <td class="metaisalcalino">
+                <span class="numero">55</span><br>
+                <span class="elemento">Cs</span><br> 
+                <span class="nome">césio</span><br> 
+                <span class="massaAtomica">132,91</span>
+            </td>
+            <td class="metaisaterroso">
+                <span class="numero">56</span><br>
+                <span class="elemento">Ba</span><br> 
+                <span class="nome">bário</span><br> 
+                <span class="massaAtomica">137,33</span>
+            </td>
+            <td class="colspan"></td>
+            <td class="metaistransicao">
+                <span class="numero">72</span><br>
+                <span class="elemento">Hf</span><br> 
+                <span class="nome">háfnio</span><br> 
+                <span class="massaAtomica">178,49</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">73</span><br>
+                <span class="elemento">Ta</span><br> 
+                <span class="nome">tântalo</span><br> 
+                <span class="massaAtomica">180,95</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">74</span><br>
+                <span class="elemento">W</span><br> 
+                <span class="nome">tungstênio</span><br> 
+                <span class="massaAtomica">183,84</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">75</span><br>
+                <span class="elemento">Re</span><br> 
+                <span class="nome">rênio</span><br> 
+                <span class="massaAtomica">186,21</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">76</span><br>
+                <span class="elemento">Os</span><br> 
+                <span class="nome">ósmio</span><br> 
+                <span class="massaAtomica">190,23</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">77</span><br>
+                <span class="elemento">Ir</span><br> 
+                <span class="nome">irídio</span><br> 
+                <span class="massaAtomica">192,22</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">78</span><br>
+                <span class="elemento">Pt</span><br> 
+                <span class="nome">platina</span><br> 
+                <span class="massaAtomica">195,08</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">79</span><br>
+                <span class="elemento">Au</span><br> 
+                <span class="nome">ouro</span><br> 
+                <span class="massaAtomica">196,97</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">80</span><br>
+                <span class="elemento">Hg</span><br> 
+                <span class="nome">mercúrio</span><br> 
+                <span class="massaAtomica">200,59</span>
+            </td>
+            <td class="outros">
+                <span class="numero">81</span><br>
+                <span class="elemento">Tl</span><br> 
+                <span class="nome">tálio</span><br> 
+                <span class="massaAtomica">204,38</span>
+            </td>
+            <td class="outros">
+                <span class="numero">82</span><br>
+                <span class="elemento">Pb</span><br> 
+                <span class="nome">chumbo</span><br> 
+                <span class="massaAtomica">207,2</span>
+            </td>
+            <td class="outros">
+                <span class="numero">83</span><br>
+                <span class="elemento">Bi</span><br> 
+                <span class="nome">bismuto</span><br> 
+                <span class="massaAtomica">208,98</span>
+            </td>
+            <td class="semimetais">
+                <span class="numero">84</span><br>
+                <span class="elemento">Po</span><br> 
+                <span class="nome">polônio</span><br> 
+                <span class="massaAtomica">[209]</span>
+            </td>
+            <td class="halogenios">
+                <span class="numero">85</span><br>
+                <span class="elemento">At</span><br> 
+                <span class="nome">astato</span><br> 
+                <span class="massaAtomica">[210]</span>
+            </td>
+            <td class="gasesnobres">
+                <span class="numero">86</span><br>
+                <span class="elemento">Rn</span><br> 
+                <span class="nome">radônio</span><br> 
+                <span class="massaAtomica">[222]</span>
+            </td>
+        </tr>
+        <tr>
+            <td class="metaisalcalino">
+                <span class="numero">87</span><br>
+                <span class="elemento">Fr</span><br> 
+                <span class="nome">frâncio</span><br> 
+                <span class="massaAtomica">[223]</span>
+            </td>
+            <td class="metaisaterroso">
+                <span class="numero">88</span><br>
+                <span class="elemento">Ra</span><br> 
+                <span class="nome">rádio</span><br> 
+                <span class="massaAtomica">[226]</span>
+            </td>
+            <td class="colspan"></td>
+            <td class="metaistransicao">
+                <span class="numero">104</span><br>
+                <span class="elemento">Rf</span><br> 
+                <span class="nome">rutherfórdio</span><br> 
+                <span class="massaAtomica">[267]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">105</span><br>
+                <span class="elemento">Db</span><br> 
+                <span class="nome">dúbnio</span><br> 
+                <span class="massaAtomica">[268]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">106</span><br>
+                <span class="elemento">Sg</span><br> 
+                <span class="nome">seabórgio</span><br> 
+                <span class="massaAtomica">[269]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">107</span><br>
+                <span class="elemento">Bh</span><br> 
+                <span class="nome">bóhrio</span><br> 
+                <span class="massaAtomica">[270]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">108</span><br>
+                <span class="elemento">Hs</span><br> 
+                <span class="nome">hássio</span><br> 
+                <span class="massaAtomica">[269]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">109</span><br>
+                <span class="elemento">Mt</span><br> 
+                <span class="nome">meitnério</span><br> 
+                <span class="massaAtomica">[278]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">110</span><br>
+                <span class="elemento">Ds</span><br> 
+                <span class="nome">darmstádtio</span><br> 
+                <span class="massaAtomica">[281]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">111</span><br>
+                <span class="elemento">Rg</span><br> 
+                <span class="nome">roentgênio</span><br> 
+                <span class="massaAtomica">[281]</span>
+            </td>
+            <td class="metaistransicao">
+                <span class="numero">112</span><br>
+                <span class="elemento">Cn</span><br> 
+                <span class="nome">copernício</span><br> 
+                <span class="massaAtomica">[285]</span>
+            </td>
+            <td class="outros">
+                <span class="numero">113</span><br>
+                <span class="elemento">Nh</span><br> 
+                <span class="nome">nihônio</span><br> 
+                <span class="massaAtomica">[286]</span>
+            </td>
+            <td class="outros">
+                <span class="numero">114</span><br>
+                <span class="elemento">Fl</span><br> 
+                <span class="nome">fleróvio</span><br> 
+                <span class="massaAtomica">[289]</span>
+            </td>
+            <td class="outros">
+                <span class="numero">115</span><br>
+                <span class="elemento">Mc</span><br> 
+                <span class="nome">moscóvio</span><br> 
+                <span class="massaAtomica">[288]</span>
+            </td>
+            <td class="outros">
+                <span class="numero">116</span><br>
+                <span class="elemento">Lv</span><br> 
+                <span class="nome">livermório</span><br> 
+                <span class="massaAtomica">[293]</span>
+            </td>
+            <td class="halogenios">
+                <span class="numero">117</span><br>
+                <span class="elemento">Ts</span><br> 
+                <span class="nome">tenessino</span><br> 
+                <span class="massaAtomica">[294]</span>
+            </td>
+            <td class="gasesnobres">
+                <span class="numero">118</span><br>
+                <span class="elemento">Og</span><br> 
+                <span class="nome">oganessônio</span><br> 
+                <span class="massaAtomica">[294]</span>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="18" class="colspan"></td>
+        </tr>
+        <tr>
+            <td colspan="3" class="colspan"></td>
+            <td class="lantanideos">
+                <span class="numero">57</span><br>
+                <span class="elemento">La</span><br> 
+                <span class="nome">lantânio</span><br> 
+                <span class="massaAtomica">138,91</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">58</span><br>
+                <span class="elemento">Ce</span><br> 
+                <span class="nome">cério</span><br> 
+                <span class="massaAtomica">140,12</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">59</span><br>
+                <span class="elemento">Pr</span><br> 
+                <span class="nome">praseodímio</span><br> 
+                <span class="massaAtomica">140,91</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">60</span><br>
+                <span class="elemento">Nd</span><br> 
+                <span class="nome">neodímio</span><br> 
+                <span class="massaAtomica">144,24</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">61</span><br>
+                <span class="elemento">Pm</span><br> 
+                <span class="nome">promécio</span><br> 
+                <span class="massaAtomica">[145]</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">62</span><br>
+                <span class="elemento">Sm</span><br> 
+                <span class="nome">samário</span><br> 
+                <span class="massaAtomica">150,36</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">63</span><br>
+                <span class="elemento">Eu</span><br> 
+                <span class="nome">európio</span><br> 
+                <span class="massaAtomica">151,96</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">64</span><br>
+                <span class="elemento">Gd</span><br> 
+                <span class="nome">gadolínio</span><br> 
+                <span class="massaAtomica">157,25</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">65</span><br>
+                <span class="elemento">Tb</span><br> 
+                <span class="nome">térbio</span><br> 
+                <span class="massaAtomica">158,93</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">66</span><br>
+                <span class="elemento">Dy</span><br> 
+                <span class="nome">disprósio</span><br> 
+                <span class="massaAtomica">162,50</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">67</span><br>
+                <span class="elemento">Ho</span><br> 
+                <span class="nome">hólmio</span><br> 
+                <span class="massaAtomica">164,93</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">68</span><br>
+                <span class="elemento">Er</span><br> 
+                <span class="nome">érbio</span><br> 
+                <span class="massaAtomica">167,26</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">69</span><br>
+                <span class="elemento">Tm</span><br> 
+                <span class="nome">túlio</span><br> 
+                <span class="massaAtomica">168,93</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">70</span><br>
+                <span class="elemento">Yb</span><br> 
+                <span class="nome">itérbio</span><br> 
+                <span class="massaAtomica">173,05</span>
+            </td>
+            <td class="lantanideos">
+                <span class="numero">71</span><br>
+                <span class="elemento">Lu</span><br> 
+                <span class="nome">lutécio</span><br> 
+                <span class="massaAtomica">174,97</span>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="3" class="colspan"></td>
+            <td class="actinidios">
+                <span class="numero">89</span><br>
+                <span class="elemento">Ac</span><br> 
+                <span class="nome">actínio</span><br> 
+                <span class="massaAtomica">[227]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">90</span><br>
+                <span class="elemento">Th</span><br> 
+                <span class="nome">tório</span><br> 
+                <span class="massaAtomica">232,04</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">91</span><br>
+                <span class="elemento">Pa</span><br> 
+                <span class="nome">protactínio</span><br> 
+                <span class="massaAtomica">231,04</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">92</span><br>
+                <span class="elemento">U</span><br> 
+                <span class="nome">urânio</span><br> 
+                <span class="massaAtomica">238,03</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">93</span><br>
+                <span class="elemento">Np</span><br> 
+                <span class="nome">netúnio</span><br> 
+                <span class="massaAtomica">[237]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">94</span><br>
+                <span class="elemento">Pu</span><br> 
+                <span class="nome">plutônio</span><br> 
+                <span class="massaAtomica">[244]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">95</span><br>
+                <span class="elemento">Am</span><br> 
+                <span class="nome">amerício</span><br> 
+                <span class="massaAtomica">[243]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">96</span><br>
+                <span class="elemento">Cm</span><br> 
+                <span class="nome">cúrio</span><br> 
+                <span class="massaAtomica">[247]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">97</span><br>
+                <span class="elemento">Bk</span><br> 
+                <span class="nome">berquélio</span><br> 
+                <span class="massaAtomica">[247]</span>
+            </td>
+            
+            <td class="actinidios">
+                <span class="numero">98</span><br>
+                <span class="elemento">Cf</span><br> 
+                <span class="nome">califórnio</span><br> 
+                <span class="massaAtomica">[251]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">99</span><br>
+                <span class="elemento">Es</span><br> 
+                <span class="nome">einstênio</span><br> 
+                <span class="massaAtomica">[252]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">100</span><br>
+                <span class="elemento">Fm</span><br> 
+                <span class="nome">férmio</span><br> 
+                <span class="massaAtomica">[257]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">101</span><br>
+                <span class="elemento">Md</span><br> 
+                <span class="nome">mendelévio</span><br> 
+                <span class="massaAtomica">[258]</span>
+            </td>
+            <td class="actinidios">
+                <span class="numero">102</span><br>
+                <span class="elemento">No</span><br> 
+                <span class="nome">nobélio</span><br> 
+                <span class="massaAtomica">[259]</span>
+            </td>
+            <td class="actinidios" >
+                <span class="numero">103</span><br>
+                <span class="elemento">Lr</span><br> 
+                <span class="nome">laurêncio</span><br> 
+                <span class="massaAtomica">[262]</span>
+            </td>
+        </tr>
+    </table>
+    <hr>
+    <section>
+        <h3>Legenda:</h3>
+    </section>
+    <footer>
+        <ul>
+            <li><div class="legendacolor nãometais"></div>Não Metais</li>
+            <li><div class="legendacolor gasesnobres"></div>Gases Nobres</li>
+            <li><div class="legendacolor metaisalcalino"></div>Metais alcalinos</li>
+        </ul>
+        <ul>
+            <li><div class="legendacolor metaisaterroso"></div>Metais alcalino-terrosos</li>
+            <li><div class="legendacolor semimetais"></div>Semimetais</li>
+            <li><div class="legendacolor halogenios"></div>Halogênios</li>
+        </ul>
+        <ul>
+            <li><div class="legendacolor outros"></div>Outros Metais</li>
+            <li><div class="legendacolor metaistransicao"></div>Metais de Transição</li>
+            <li><div class="legendacolor lantanideos"></div>Lantanídeos</li>
+        </ul>
+        <ul>
+            <li><div class="legendacolor actinidios"></div>Actinídios</li>
+        </ul>
+    </footer>
+  </body>
+</html>

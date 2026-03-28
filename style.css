@@ -1,0 +1,206 @@
+
+body{
+    font-family: "Nunito";
+    transition: background-color 0.3s, color 0.3s;
+}
+table {
+    width: 100%;
+    border-spacing: 5px;
+    box-shadow: 5px, 5px, 15px rgba(0,0,0,0.2);
+}
+td {
+    padding: 5px;
+    width: 5.5%;
+    height: 55px;
+    text-align: center;
+    border: solid 2px black;
+    border-radius: 10px;
+    transition: 0.2s;
+    
+}
+
+td:hover{
+    cursor: pointer;
+    transform: scale(1.07)   
+}
+
+.numero {
+    font-size: 10px;
+    margin-right: 90%;
+}
+
+.nome {
+    font-size: 14px;
+}
+
+.colspan {
+    border: 0;
+    width: 10px;  
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.card {
+    text-align: left;
+    font-size: 24px;
+    color: #FFF;
+}
+
+.card:hover {
+    transform: scale(1);
+}
+
+.elemento {
+    font-weight: bold;
+}
+
+.massaAtomica {
+    font-size: 12px;
+}
+
+.nãometais {
+    background-color: rgba(58, 185, 19, 0.685);
+    cursor: pointer;
+    
+}
+
+.gasesnobres {
+    background-color: rgba(19, 127, 250, 0.774);
+    cursor: pointer;
+}
+
+.metaisalcalino {
+    background-color: orange;
+    cursor: pointer;
+}
+
+.metaisaterroso {
+    background-color: rgba(255, 255, 0, 0.616);
+    cursor: pointer;
+}
+
+.semimetais {
+    background-color: rgba(23, 179, 158, 0.788);
+    cursor: pointer;
+}
+
+.halogenios {
+    background-color: rgb(0, 225, 255);
+    cursor: pointer;
+}
+
+.outros {
+    background-color: rgb(112, 163, 175);
+    cursor: pointer;
+}
+
+.metaistransicao {
+    background-color: rgb(248, 97, 97);
+    cursor: pointer;
+}
+
+.lantanideos {
+    background-color: rgba(35, 235, 235, 0.911);
+    cursor: pointer;
+}
+
+.actinidios {
+    background-color: rgb(236, 179, 250);
+    cursor: pointer;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100px;
+    width: 20%;
+    list-style: none;
+}
+
+li {
+    width: 100%;
+    display: flex;
+    color: #000000;
+}
+
+.legendacolor {
+    width: 20px;
+    height: 20px;
+    margin-right: 20px;
+    border: solid 1px #000000;    
+}
+
+footer {
+    display: flex;
+    justify-content: space-around;
+}
+
+.bigsquare {
+    height: 90%;
+    width: 30%;
+    border: solid 2px #FFF;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+    padding: 10px;
+}
+
+#numc {
+    font-size: 26px;
+    margin-right: 90%;
+    color: #FFF;
+}
+
+#simbolo {
+    font-size: 80px;
+    font-weight: bold;
+    color: #FFF;
+}
+
+#numa {
+    font-size: 16px;
+    color: #FFF;
+}
+
+#nomec {
+    font-size: 20px;
+}
+
+h1 {
+    color: #000000;
+}
+h2{
+    text-align: justify;
+    font-size: 20px;
+}
+
+.textP{
+    transform: rotate(90deg)
+}
+button{
+    border-radius: 10%;
+}
+body.dark-mode {
+    background-color: #121212; 
+    color: #ffffff;            
+}
+body.dark-mode h1, body.dark-mode li {
+    color: #ffffff;
+}
+body.dark-mode td {
+    border-color: #050505; 
+}
+body.dark-mode td:not(.colspan) {   
+    filter: brightness(0.8) saturate(1.2);
+    color: #ffffff; 
+}
+body.dark-mode .legendacolor {
+    border-color: #fff;
+}
